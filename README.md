@@ -2,7 +2,7 @@
 
 ### Software Engineer | Full-Stack Developer | Embedded Systems
 
-I'm a Software Engineer at **HCLTech**, with experience in enterprise application support, software development, workflow automation, and cloud technologies.
+I'm a Software Engineer with experience in enterprise application development, maintenance and support, software development, workflow automation, and cloud technologies.
 
 I enjoy exploring different areas of software engineering, from building full-stack applications and backend systems to understanding how software interacts with hardware.
 
